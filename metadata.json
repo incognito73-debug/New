@@ -1,0 +1,8 @@
+{
+  "name": "Remix COLDSONIC",
+  "description": "A competitive intelligence arena for learning, unlearning, and advancing mastery.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
